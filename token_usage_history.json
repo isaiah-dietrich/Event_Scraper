@@ -190,5 +190,13 @@
     "input_tokens": 270700,
     "output_tokens": 37767,
     "total_tokens": 308467
+  },
+  {
+    "timestamp": "2026-12-01T05:54:44",
+    "mode": "normal",
+    "call_count": 137,
+    "input_tokens": 403433,
+    "output_tokens": 41743,
+    "total_tokens": 445176
   }
 ]
