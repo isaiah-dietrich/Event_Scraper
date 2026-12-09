@@ -84,6 +84,16 @@ SITE_URLS = [
     "https://ai.georgia.gov/events",
     "https://technorthatlanta.org/events/list/",
     "https://aievents.now/atlanta",
+    "https://www.atlantaaievents.com/events",
+    "https://www.aicamp.ai/event/eventsquery?city=US-Atlanta",
+    "https://atlantaaiweek.com/calendar",
+    "https://joineta.org/discover/artificial-intelligence-in-georgia",
+    "https://www.meetup.com/atl-ai/events/",
+    "https://www.meetup.com/atlanta-deep-learning/events/",
+    "https://www.meetup.com/atlanta-artificial-intelligence-meetup/events/",
+    "https://www.meetup.com/atlanta-ai-builders/events/",
+    # No events at all, past or upcoming, as of 2026-12-09 - enable if it becomes active.
+    # "https://www.meetup.com/north-atlanta-ai-meetup-group/events/",
 ]
 
 # Each site gets its own fetch (a Firecrawl scrape call, see scrape.fetch)
